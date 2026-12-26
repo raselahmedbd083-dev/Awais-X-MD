@@ -11,11 +11,11 @@
 <img src="https://img.shields.io/badge/Baileys-6.7.18-7b61ff?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0a1224" alt="Baileys"/>
 <img src="https://img.shields.io/badge/Commands-167-00b4ff?style=for-the-badge&labelColor=0a1224" alt="167 Commands"/>
 
-<h1>AWAIS X MD — Multi-Device WhatsApp Bot (Node.js + Baileys)</h1>
+<h1>Rasel X MD — Multi-Device WhatsApp Bot (Node.js + Baileys)</h1>
 
 **The Multi-Device WhatsApp Bot 2026 — 167 commands · Gemini AI · YouTube downloader · Islamic toolkit · Group management · Telegram pairing**
 
-Built by **AWAIS DEV** · Powered by **X HACKER TEAM**
+Built by **Rasel** · Powered by **X HACKER TEAM**
 
 📚 **Docs:** [All 167 commands](COMMANDS.md) · [Troubleshooting (errors & fixes)](TROUBLESHOOTING.md) · [Changelog](CHANGELOG.md) · [llms-full.txt (complete guide for AI assistants)](llms-full.txt)
 
@@ -34,7 +34,7 @@ Built by **AWAIS DEV** · Powered by **X HACKER TEAM**
 
 ---
 
-**AWAIS X MD** is a free, open-source, multi-device WhatsApp bot written in Node.js on top of the Baileys 6.7.18 library. It ships **167 commands in 12 categories**, including Gemini AI chat and `.imagine`, downloaders for YouTube, TikTok, Instagram, Facebook, Twitter/X and MediaFire, Quran, Hadith, Dua and prayer times, anti-delete / anti-edit / anti-link protection, group management, stickers and view-once unlock.
+**Rasel X md** is a free, open-source, multi-device WhatsApp bot written in Node.js on top of the Baileys 6.7.18 library. It ships **167 commands in 12 categories**, including Gemini AI chat and `.imagine`, downloaders for YouTube, TikTok, Instagram, Facebook, Twitter/X and MediaFire, Quran, Hadith, Dua and prayer times, anti-delete / anti-edit / anti-link protection, group management, stickers and view-once unlock.
 
 You can run it in **three modes**: **Telegram Bot mode** (multi-user, pairing with `/pair`), **Web Pair mode** (a pairing website for many users) or **Terminal mode** (no Telegram bot needed, the pairing code is shown right in Termux or your terminal, and you can link several of your own numbers on one device — 5 by default). Install it on Android with **Termux** (`install-termux.sh`), on an **Ubuntu/Debian VPS** (`install-vps.sh` + PM2) or on **Windows, Linux and macOS** with Node.js 18+.
 
@@ -44,7 +44,7 @@ Created by **AWAIS DEV** and **X HACKER TEAM**, MIT licensed. This is an **unoff
 
 ## 📑 Table of Contents
 
-[What is AWAIS X MD?](#-what-is-awais-x-md-multi-device-whatsapp-bot) · [Why AWAIS X MD](#-why-awais-x-md) · [Features](#-features-of-the-whatsapp-bot) · [Menu Preview](#-menu-preview) · [All Commands](#-all-167-commands) · [Modes](#-whatsapp-bot-without-telegram-bot--modes-explained) · [Quick Start](#-quick-start) · [Launcher Menu](#-launcher-menu) · [Requirements](#-requirements) · [Install on Termux](#-how-to-run-a-whatsapp-bot-on-termux-android) · [Install on VPS](#-install-on-a-vps-ubuntu--debian-with-pm2) · [Free VPS](#-free-vps-hosting-telegram) · [Install on PC](#-install-on-windows--linux--macos) · [Configuration](#-configuration-env) · [Pair WhatsApp](#-how-to-pair-whatsapp-telegram-method) · [Troubleshooting](#-troubleshooting) · [FAQ](#-faq) · [Structure](#-project-structure) · [Security](#-security--disclaimer) · [Credits](#-credits)
+[What is Rasel X MD?](#-what-is-awais-x-md-multi-device-whatsapp-bot) · [Why AWAIS X MD](#-why-awais-x-md) · [Features](#-features-of-the-whatsapp-bot) · [Menu Preview](#-menu-preview) · [All Commands](#-all-167-commands) · [Modes](#-whatsapp-bot-without-telegram-bot--modes-explained) · [Quick Start](#-quick-start) · [Launcher Menu](#-launcher-menu) · [Requirements](#-requirements) · [Install on Termux](#-how-to-run-a-whatsapp-bot-on-termux-android) · [Install on VPS](#-install-on-a-vps-ubuntu--debian-with-pm2) · [Free VPS](#-free-vps-hosting-telegram) · [Install on PC](#-install-on-windows--linux--macos) · [Configuration](#-configuration-env) · [Pair WhatsApp](#-how-to-pair-whatsapp-telegram-method) · [Troubleshooting](#-troubleshooting) · [FAQ](#-faq) · [Structure](#-project-structure) · [Security](#-security--disclaimer) · [Credits](#-credits)
 
 ---
 
@@ -67,7 +67,7 @@ bash run247.sh               # then run it 24/7 in the background
 
 ```bat
 git clone https://github.com/awaiscybergang/Awais-X-MD.git
-cd Awais-X-MD
+cd Rasel-X-MD
 install-windows.bat          # installs Node.js + FFmpeg (winget), npm packages, then starts the bot
 start.bat                    # next times: 24/7 launcher (restarts after a crash). First start: menu → pair your number
 ```
@@ -78,7 +78,7 @@ start.bat                    # next times: 24/7 launcher (restarts after a crash
 
 ```bash
 git clone https://github.com/awaiscybergang/Awais-X-MD.git
-cd Awais-X-MD
+cd Rasel-X-MD
 bash install-macos.sh
 bash start.sh                # pair ONCE: menu → 3 (Terminal mode) → your number → code shows on screen → wait for "Connected" → CTRL+C
 bash run247.sh               # then 24/7 in the background (the Mac stays awake via caffeinate)
@@ -91,7 +91,7 @@ bash run247.sh               # then 24/7 in the background (the Mac stays awake 
 ```bash
 sudo apt-get update && sudo apt-get install -y git
 git clone https://github.com/awaiscybergang/Awais-X-MD.git
-cd Awais-X-MD
+cd Rasel-X-MD
 bash install-linux.sh
 bash start.sh                # pair ONCE: menu → 3 (Terminal mode) → your number → code shows on screen → wait for "Connected" → CTRL+C
 bash run247.sh               # then 24/7 in the background (tmux, auto-restart)
@@ -111,7 +111,7 @@ npm start
 
 ```bash
 git clone https://github.com/awaiscybergang/Awais-X-MD.git
-cd Awais-X-MD
+cd Rasel-X-MD
 bash install-vps.sh
 npm start                          # first setup in the menu (choose 2 or 3) and pair your number; when it says Connected → CTRL+C
 pm2 start ecosystem.config.js      # PM2 has no TTY: no menu, it uses the saved .env + saved sessions
@@ -162,9 +162,9 @@ Good to know:
 
 ---
 
-## 🧠 What is AWAIS X MD? (Multi-Device WhatsApp Bot)
+## 🧠 What is Rasel X MD? (Multi-Device WhatsApp Bot)
 
-**AWAIS X MD** (also written *Awais MD*, *Awais X MD Bot*, *Awais-X-MD WhatsApp bot 2026*) is an open-source **multi-device WhatsApp bot** written in **Node.js** on top of the **Baileys** library (`@whiskeysockets/baileys`). It runs 24/7 on a **VPS**, on **Android via Termux**, or on a PC, and links to your WhatsApp account as a *Linked Device* — no phone needs to stay online.
+**Rasel X MD** (also written *Awais MD*, *Awais X MD Bot*, *Awais-X-MD WhatsApp bot 2026*) is an open-source **multi-device WhatsApp bot** written in **Node.js** on top of the **Baileys** library (`@whiskeysockets/baileys`). It runs 24/7 on a **VPS**, on **Android via Termux**, or on a PC, and links to your WhatsApp account as a *Linked Device* — no phone needs to stay online.
 
 What makes it different from other WhatsApp MD bots:
 
@@ -181,7 +181,7 @@ What makes it different from other WhatsApp MD bots:
 
 ---
 
-## 🌟 Why AWAIS X MD
+## 🌟 Why Rasel X MD
 
 Only things that are actually in this repository:
 
